@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Cobrinha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 Jogo da Cobrinha</h1>
+            <div class="score-container">
+                <span>Pontuação: <span id="score">0</span></span>
+                <span>Recorde: <span id="highScore">0</span></span>
+            </div>
+        </header>
+        
+        <div class="game-container">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="game-over" id="gameOver">
+                <h2>Game Over!</h2>
+                <p>Sua pontuação: <span id="finalScore">0</span></p>
+                <button id="restartBtn">Jogar Novamente</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="mobile-controls">
+                <button class="control-btn" id="upBtn">↑</button>
+                <div class="middle-row">
+                    <button class="control-btn" id="leftBtn">←</button>
+                    <button class="control-btn" id="rightBtn">→</button>
+                </div>
+                <button class="control-btn" id="downBtn">↓</button>
+            </div>
+            <div class="instructions">
+                <p><strong>Controles:</strong></p>
+                <p>Desktop: Use as setas do teclado</p>
+                <p>Mobile: Use os botões na tela</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
